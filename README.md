@@ -1,21 +1,18 @@
 # AI Libraries Pack
 
-Modular low-poly character recipes and custom parts for `lowpoly_characters` 0.0.1. This is an overlay: install or copy `parts/`, `recipes/`, `animation_assets/`, and `expressions/` into the library root. Recipes use stock variants from `docs/asset_spec.json` as well as the custom parts in this repository.
+Modular low-poly character recipes and custom parts for `lowpoly_characters` 0.0.1. Install or copy `parts/`, `recipes/`, `animation_assets/`, and `expressions/` into a compatible library checkout. Recipes can use the library's stock variants listed in `docs/asset_spec.json`.
 
 ## Characters
 
-Alien, ghost, vampire, wolf-man, fish-man, cow-man, plant-man, reptile-man, chicken-man, prince, princess, king, queen, robot, cyborg, mecha, insectoid, and monster.
+Creature and royal characters from the earlier pack, plus dwarf, witch, dragonkin, mermaid, skeleton, and mushroom folk.
 
-## Custom assets
+## Additional custom assets
 
-- Four bespoke angular character heads plus the initial set of creature heads.
-- Gold royal crown, jeweled tiara, and medallion.
-- `alien_greet`, `royal_salute`, and `monster_roar` animation assets.
-- `curious`, `regal`, and `snarl` facial expressions.
+- Custom dwarf head, witch hat, and crystal staff.
+- `eerie`, `confident`, and `determined` facial expressions.
+- `spellcast`, `dragon_roar`, and `float_loop` animations.
 
-## Install and validate
-
-Copy the folders into the root of a compatible `lowpoly_characters` checkout, then run:
+## Validate in the library checkout
 
 ```bash
 python asset_tool.py ini parts
@@ -28,4 +25,4 @@ python asset_tool.py validate animation_assets
 python asset_tool.py validate expressions
 ```
 
-Assemble a character, for example: `python assemble.py recipes/alien.ini`. Preview assets and test custom animations with the corresponding tools in the library. Generated previews, characters, and GLBs are intentionally not committed.
+Generated previews, assembled characters, and GLBs are not committed; regenerate them with the library tools.
