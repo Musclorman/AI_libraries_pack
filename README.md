@@ -1,28 +1,7 @@
-# AI Libraries Pack
+# Toon & Puppet Character Add-on
 
-Modular low-poly character recipes and custom parts for `lowpoly_characters` 0.0.1. Install or copy `parts/`, `recipes/`, `animation_assets/`, and `expressions/` into a compatible library checkout. Recipes can use the library's stock variants listed in `docs/asset_spec.json`.
+An expansion pack for `lowpoly_characters` 0.0.1 with cartoon, anime, modeling-clay, animal-humanoid, puppet, doll, clown, mime, and jester recipes. It adds custom low-poly heads, a clown nose, a bow tie, facial expressions, and animations.
 
-## Characters
+Copy `parts/`, `recipes/`, `expressions/`, and `animation_assets/` into a compatible library checkout. Stock apparel and animal appendages are referenced by their standard variants from `docs/asset_spec.json`.
 
-Creature and royal characters from the earlier pack, plus dwarf, witch, dragonkin, mermaid, skeleton, and mushroom folk.
-
-## Additional custom assets
-
-- Custom dwarf head, witch hat, and crystal staff.
-- `eerie`, `confident`, and `determined` facial expressions.
-- `spellcast`, `dragon_roar`, and `float_loop` animations.
-
-## Validate in the library checkout
-
-```bash
-python asset_tool.py ini parts
-python asset_tool.py ini recipes
-python asset_tool.py ini animation_assets
-python asset_tool.py ini expressions
-python asset_tool.py validate parts
-python asset_tool.py validate recipes
-python asset_tool.py validate animation_assets
-python asset_tool.py validate expressions
-```
-
-Generated previews, assembled characters, and GLBs are not committed; regenerate them with the library tools.
+Validate from the library root with `python asset_tool.py ini <path>` followed by `python asset_tool.py validate <path>` for the added folders. Generated previews and assembled models are deliberately not included.
