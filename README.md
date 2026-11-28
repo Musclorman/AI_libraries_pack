@@ -1,20 +1,10 @@
-# AI Libraries Pack
+# Expanded Humanoid Character Library
 
-Character recipes and modular low-poly parts for the `lowpoly_characters` 0.0.1 library. This repository is an overlay: copy `parts/`, `recipes/`, `expressions/`, and `animation_assets/` into a compatible library checkout. Stock apparel and accessories referenced by recipes are listed in that library's `docs/asset_spec.json`.
+An asset overlay for `lowpoly_characters` 0.0.1. Includes expanded animal-folk and aquatic recipes, fantasy heroes and villains, pirates, dolls and puppets, custom heads and held props, expressions, looping animations, and extra material definitions.
 
-## Character themes
+Install by copying `parts/`, `recipes/`, `expressions/`, `animation_assets/`, and `materials.ini` into a compatible library checkout. Stock variants referenced by recipes are from the library's `docs/asset_spec.json`; custom variants live here.
 
-Creature and royal characters, cartoon/anime/clay/puppet/doll/clown characters, and the newest panda, aquatic, fantasy, superhero, pirate, athlete, robot, ninja, villager, and rabbit-folk recipes.
-
-## Custom additions in this expansion
-
-- Panda and shark-folk modular heads, pirate tricorn, and ninja hood.
-- `heroic`, `playful`, and `focused` expressions.
-- `ninja_ready`, `pirate_salute`, and `victory_pose` animations.
-
-## Validate
-
-From the root of a compatible `lowpoly_characters` checkout:
+Validate from the library root:
 
 ```bash
 python asset_tool.py ini parts
@@ -27,4 +17,4 @@ python asset_tool.py validate expressions
 python asset_tool.py validate animation_assets
 ```
 
-Generated previews and assembled models are not committed; regenerate them with the library tools.
+Run `python assemble.py recipes/<name>.ini` to assemble a recipe. Generated previews and GLBs are omitted and can be regenerated with the library tools.
