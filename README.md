@@ -6,6 +6,10 @@ An asset overlay for `lowpoly_characters` 0.0.1. Includes expanded animal-folk a
 
 The 216 additional materials are stored under `materials/` and indexed by the root `pack.ini`. Each category file uses the same `[material.<id>]` fields as `materials.ini` (`color`, `metallic`, `roughness`, and optional `emissive`). The categories cover heroic fantasy, supernatural effects, superhero suits and armor, pirate gear, dolls and puppets, and monsters. Copy the desired category definitions into the compatible library's `materials.ini` when installing them alongside the character assets.
 
+## Recipe variants
+
+The `recipes/` directory now includes 24 additional character recipes that extend the existing heroic fantasy, supernatural, superhero, pirate, doll/marionette, and monster archetypes. The root `pack.ini` indexes this addition. Variants reuse the pack's established recipe format and base-library parts, so they can be assembled with the compatible character library.
+
 Install the character overlay by copying `parts/`, `recipes/`, `expressions/`, `animation_assets/`, and `materials.ini` into a compatible library checkout. Stock variants referenced by recipes are from the library's default assets. The optional expanded materials are in `materials/`; see `pack.ini` for the category index.
 
 Validate from the library root:
