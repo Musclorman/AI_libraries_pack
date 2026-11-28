@@ -1,8 +1,12 @@
 # Expanded Humanoid Character Library
 
-An asset overlay for `lowpoly_characters` 0.0.1. Includes expanded animal-folk and aquatic recipes, fantasy heroes and villains, pirates, dolls and puppets, custom heads and held props, expressions, looping animations, and extra material definitions.
+An asset overlay for `lowpoly_characters` 0.0.1. Includes expanded animal-folk and aquatic recipes, fantasy heroes and villains, pirates, dolls and puppets, custom heads and held props, expressions, animation assets, and a themed material library.
 
-Install by copying `parts/`, `recipes/`, `expressions/`, `animation_assets/`, and `materials.ini` into a compatible library checkout. Stock variants referenced by recipes are from the library's `docs/asset_spec.json`; custom variants live here.
+## Material pack
+
+The 216 additional materials are stored under `materials/` and indexed by the root `pack.ini`. Each category file uses the same `[material.<id>]` fields as `materials.ini` (`color`, `metallic`, `roughness`, and optional `emissive`). The categories cover heroic fantasy, supernatural effects, superhero suits and armor, pirate gear, dolls and puppets, and monsters. Copy the desired category definitions into the compatible library's `materials.ini` when installing them alongside the character assets.
+
+Install the character overlay by copying `parts/`, `recipes/`, `expressions/`, `animation_assets/`, and `materials.ini` into a compatible library checkout. Stock variants referenced by recipes are from the library's default assets. The optional expanded materials are in `materials/`; see `pack.ini` for the category index.
 
 Validate from the library root:
 
