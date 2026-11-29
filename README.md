@@ -1,16 +1,20 @@
 # Expanded Humanoid Character Library
 
-An asset overlay for `lowpoly_characters` 0.0.1. Includes expanded animal-folk and aquatic recipes, fantasy heroes and villains, pirates, dolls and puppets, custom heads and held props, expressions, animation assets, and a themed material library.
+An asset overlay for `lowpoly_characters` 0.0.1. Includes expanded animal-folk and aquatic recipes, fantasy heroes and villains, pirates, dolls and puppets, custom heads and held props, expressions, animations, and material sets.
+
+## 3D mesh stability
+
+For asset-authoring rules that help prevent surface flicker (z-fighting) in current and future models, see [3D mesh stability](docs/3d-mesh-stability.md). This repository contains assets, not the 3D viewer; renderer-side depth-buffer or texture/shader bugs must be corrected in the viewer itself.
 
 ## Material pack
 
-The 216 additional materials are stored under `materials/` and indexed by the root `pack.ini`. Each category file uses the same `[material.<id>]` fields as `materials.ini` (`color`, `metallic`, `roughness`, and optional `emissive`). The categories cover heroic fantasy, supernatural effects, superhero suits and armor, pirate gear, dolls and puppets, and monsters. Copy the desired category definitions into the compatible library's `materials.ini` when installing them alongside the character assets.
+The 216 additional materials are stored under `materials/` and indexed by the root `pack.ini`. Each category file uses the same `[material.<id>]` fields as `materials.ini` (`color`, `metallic`, `roughness`, etc.).
 
 ## Recipe variants
 
-The `recipes/` directory now includes 24 additional character recipes that extend the existing heroic fantasy, supernatural, superhero, pirate, doll/marionette, and monster archetypes. The root `pack.ini` indexes this addition. Variants reuse the pack's established recipe format and base-library parts, so they can be assembled with the compatible character library.
+The `recipes/` directory includes character recipes that extend the existing heroic fantasy, supernatural, superhero, pirate, doll/marionette, monster, and science-fiction archetypes. The root `pack.ini` indexes the pack contents.
 
-Install the character overlay by copying `parts/`, `recipes/`, `expressions/`, `animation_assets/`, and `materials.ini` into a compatible library checkout. Stock variants referenced by recipes are from the library's default assets. The optional expanded materials are in `materials/`; see `pack.ini` for the category index.
+Install the character overlay by copying `parts/`, `recipes/`, `expressions/`, `animation_assets/`, and `materials.ini` into a compatible library checkout. Stock variants referenced by recipes are provided by the base library.
 
 Validate from the library root:
 
