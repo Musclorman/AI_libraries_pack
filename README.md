@@ -8,13 +8,15 @@ For asset-authoring rules that help prevent surface flicker (z-fighting) in curr
 
 ## Material pack
 
-The 216 additional materials are stored under `materials/` and indexed by the root `pack.ini`. Each category file uses the same `[material.<id>]` fields as `materials.ini` (`color`, `metallic`, `roughness`, etc.).
+The material pack contains 2,337 definitions, including 2,100 new palette variants across twenty-one themes, stored under `materials/`. Each category file uses the same `[material.<id>]` fields as the compatible library's `materials.ini` (`color`, `metallic`, `roughness`, etc.). This overlay does not include its own `materials.ini` or root `pack.ini`; merge the category files into the compatible library's material index as required.
 
 ## Recipe variants
 
-The `recipes/` directory includes character recipes that extend the existing heroic fantasy, supernatural, superhero, pirate, doll/marionette, monster, and science-fiction archetypes. The root `pack.ini` indexes the pack contents.
+The `recipes/` directory includes 100 additional low-poly character recipes spanning ten original settings and ten professions, alongside variants extending the heroic fantasy, supernatural, superhero, pirate, doll/marionette, monster, and science-fiction archetypes.
 
-Install the character overlay by copying `parts/`, `recipes/`, `expressions/`, `animation_assets/`, and `materials.ini` into a compatible library checkout. Stock variants referenced by recipes are provided by the base library.
+The `animation_assets/` directory contains 1,016 animation clips, including 1,000 new variations across 25 motion families.
+
+Install the character overlay by copying `parts/`, `recipes/`, `expressions/`, `animation_assets/`, and `materials/` into a compatible library checkout. Merge the material category files into that library's material index as its tooling requires. Stock variants referenced by recipes are provided by the base library.
 
 Validate from the library root:
 
